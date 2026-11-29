@@ -32,18 +32,18 @@
                                 <g>
                                     <rect class="day" x="0" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="15" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="30" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="45" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
-                                    <rect class="day" x="60" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="75" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
+                                    <rect class="day" x="30" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
+                                    <rect class="day" x="45" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="60" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
+                                    <rect class="day" x="75" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="90" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="105" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="120" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
+                                    <rect class="day" x="105" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
+                                    <rect class="day" x="120" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="135" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="150" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="165" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="180" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#30a14e" rx="2" ry="2"/>
+                                    <rect class="day" x="180" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
+                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                 </g>
                             </svg>
                         </div>
@@ -51,7 +51,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M1 2.5A2.5 2.5 0 013.5 0h8.75a.75.75 0 01.75.75v3.5a.75.75 0 01-1.5 0V1.5h-8a1 1 0 00-1 1v6.708A2.492 2.492 0 013.5 9h3.25a.75.75 0 010 1.5H3.5a1 1 0 100 2h5.75a.75.75 0 010 1.5H3.5A2.5 2.5 0 011 11.5v-9zm13.23 7.79a.75.75 0 001.06-1.06l-2.505-2.505a.75.75 0 00-1.06 0L9.22 9.229a.75.75 0 001.06 1.061l1.225-1.224v6.184a.75.75 0 001.5 0V9.066l1.224 1.224z"/>
                             </svg>
-                            Contributed to 30 repositories
+                            Contributed to 29 repositories
                         </div>
                     </section>
                 </div>
@@ -69,7 +69,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M10.5 7.75a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zm1.43.75a4.002 4.002 0 01-7.86 0H.75a.75.75 0 110-1.5h3.32a4.001 4.001 0 017.86 0h3.32a.75.75 0 110 1.5h-3.32z"/>
                             </svg>
-                            2801 Commits
+                            2802 Commits
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -177,7 +177,7 @@
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                         <path fill-rule="evenodd" d="M2.75 1.5a.25.25 0 00-.25.25v12.5c0 .138.112.25.25.25h10.5a.25.25 0 00.25-.25V4.664a.25.25 0 00-.073-.177l-2.914-2.914a.25.25 0 00-.177-.073H2.75zM1 1.75C1 .784 1.784 0 2.75 0h7.586c.464 0 .909.184 1.237.513l2.914 2.914c.329.328.513.773.513 1.237v9.586A1.75 1.75 0 0113.25 16H2.75A1.75 1.75 0 011 14.25V1.75zm7 1.5a.75.75 0 01.75.75v1.5h1.5a.75.75 0 010 1.5h-1.5v1.5a.75.75 0 01-1.5 0V7h-1.5a.75.75 0 010-1.5h1.5V4A.75.75 0 018 3.25zm-3 8a.75.75 0 01.75-.75h4.5a.75.75 0 010 1.5h-4.5a.75.75 0 01-.75-.75z"/>
                                     </svg>
-                                    2.73m added, 1.42m removed
+                                    528k added, 448k removed
                                 </div>
                             </section>
                             <section>
@@ -213,7 +213,7 @@
             <section class="profile-languages">
     <svg xmlns="http://www.w3.org/2000/svg" style="display:block" width="480" height="150" viewBox="0 0 480 150" role="img" aria-labelledby="profile-language-title profile-language-description">
       <title id="profile-language-title">Most used languages</title>
-      <desc id="profile-language-description">Rust 40.11%, TypeScript 34.91%, Vue 9.79%, Python 5.63%, HTML 4.47%, Svelte 1.31%, CSS 1.31%, Kotlin 0.78%, Other 1.68%</desc>
+      <desc id="profile-language-description">Rust 40.75%, TypeScript 34.46%, Vue 9.67%, Python 5.55%, HTML 4.42%, CSS 1.42%, Svelte 1.29%, Kotlin 0.77%, Other 1.66%</desc>
       <style>
         .profile-languages text { fill: #59636e; font-size: 13px; }
         .profile-languages .language-heading { fill: #0366d6; font-size: 16px; }
@@ -225,13 +225,13 @@
       <path d="m19 15-5 4 5 4m5-8 5 4-5 4" fill="none" stroke="#959da5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
       <text class="language-heading" x="37" y="25">Most used languages</text>
       <clipPath id="profile-language-bar"><rect x="13" y="34" width="454" height="8" rx="4"/></clipPath>
-      <g clip-path="url(#profile-language-bar)"><rect x="13.000" y="34" width="182.115" height="8" fill="#dea584"/><rect x="195.115" y="34" width="158.502" height="8" fill="#3178c6"/><rect x="353.617" y="34" width="44.468" height="8" fill="#41b883"/><rect x="398.084" y="34" width="25.542" height="8" fill="#3572A5"/><rect x="423.626" y="34" width="20.312" height="8" fill="#e34c26"/><rect x="443.938" y="34" width="5.936" height="8" fill="#ff3e00"/><rect x="449.874" y="34" width="5.926" height="8" fill="#663399"/><rect x="455.800" y="34" width="3.551" height="8" fill="#A97BFF"/><rect x="459.350" y="34" width="7.650" height="8" fill="#8c959f"/></g>
-      <g><circle cx="18" cy="56" r="4" fill="#dea584"/><text x="29" y="60">Rust</text><text class="language-share" x="228" y="60" text-anchor="end">40.11%</text><circle cx="245" cy="56" r="4" fill="#3178c6"/><text x="256" y="60">TypeScript</text><text class="language-share" x="455" y="60" text-anchor="end">34.91%</text><circle cx="18" cy="76" r="4" fill="#41b883"/><text x="29" y="80">Vue</text><text class="language-share" x="228" y="80" text-anchor="end">9.79%</text><circle cx="245" cy="76" r="4" fill="#3572A5"/><text x="256" y="80">Python</text><text class="language-share" x="455" y="80" text-anchor="end">5.63%</text><circle cx="18" cy="96" r="4" fill="#e34c26"/><text x="29" y="100">HTML</text><text class="language-share" x="228" y="100" text-anchor="end">4.47%</text><circle cx="245" cy="96" r="4" fill="#ff3e00"/><text x="256" y="100">Svelte</text><text class="language-share" x="455" y="100" text-anchor="end">1.31%</text><circle cx="18" cy="116" r="4" fill="#663399"/><text x="29" y="120">CSS</text><text class="language-share" x="228" y="120" text-anchor="end">1.31%</text><circle cx="245" cy="116" r="4" fill="#A97BFF"/><text x="256" y="120">Kotlin</text><text class="language-share" x="455" y="120" text-anchor="end">0.78%</text><circle cx="18" cy="136" r="4" fill="#8c959f"/><text x="29" y="140">Other</text><text class="language-share" x="228" y="140" text-anchor="end">1.68%</text></g>
+      <g clip-path="url(#profile-language-bar)"><rect x="13.000" y="34" width="185.019" height="8" fill="#dea584"/><rect x="198.019" y="34" width="156.459" height="8" fill="#3178c6"/><rect x="354.478" y="34" width="43.895" height="8" fill="#41b883"/><rect x="398.372" y="34" width="25.213" height="8" fill="#3572A5"/><rect x="423.585" y="34" width="20.050" height="8" fill="#e34c26"/><rect x="443.635" y="34" width="6.450" height="8" fill="#663399"/><rect x="450.085" y="34" width="5.859" height="8" fill="#ff3e00"/><rect x="455.944" y="34" width="3.505" height="8" fill="#A97BFF"/><rect x="459.449" y="34" width="7.551" height="8" fill="#8c959f"/></g>
+      <g><circle cx="18" cy="56" r="4" fill="#dea584"/><text x="29" y="60">Rust</text><text class="language-share" x="228" y="60" text-anchor="end">40.75%</text><circle cx="245" cy="56" r="4" fill="#3178c6"/><text x="256" y="60">TypeScript</text><text class="language-share" x="455" y="60" text-anchor="end">34.46%</text><circle cx="18" cy="76" r="4" fill="#41b883"/><text x="29" y="80">Vue</text><text class="language-share" x="228" y="80" text-anchor="end">9.67%</text><circle cx="245" cy="76" r="4" fill="#3572A5"/><text x="256" y="80">Python</text><text class="language-share" x="455" y="80" text-anchor="end">5.55%</text><circle cx="18" cy="96" r="4" fill="#e34c26"/><text x="29" y="100">HTML</text><text class="language-share" x="228" y="100" text-anchor="end">4.42%</text><circle cx="245" cy="96" r="4" fill="#663399"/><text x="256" y="100">CSS</text><text class="language-share" x="455" y="100" text-anchor="end">1.42%</text><circle cx="18" cy="116" r="4" fill="#ff3e00"/><text x="29" y="120">Svelte</text><text class="language-share" x="228" y="120" text-anchor="end">1.29%</text><circle cx="245" cy="116" r="4" fill="#A97BFF"/><text x="256" y="120">Kotlin</text><text class="language-share" x="455" y="120" text-anchor="end">0.77%</text><circle cx="18" cy="136" r="4" fill="#8c959f"/><text x="29" y="140">Other</text><text class="language-share" x="228" y="140" text-anchor="end">1.66%</text></g>
     </svg>
   </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 28 Nov 2026, 14:14:59 (timezone Asia/Seoul) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 29 Nov 2026, 13:16:06 (timezone Asia/Seoul) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
