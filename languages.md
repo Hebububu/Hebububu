@@ -4,12 +4,12 @@ Ranked by GitHub’s reported code bytes across eligible repositories. Java and 
 
 | Rank | Language | Share |
 | ---: | --- | ---: |
-| 1 | Rust | 41.58% |
+| 1 | Rust | 41.57% |
 | 2 | TypeScript | 33.88% |
-| 3 | Vue | 9.51% |
-| 4 | Python | 5.48% |
+| 3 | Vue | 9.50% |
+| 4 | Python | 5.49% |
 | 5 | HTML | 4.34% |
-| 6 | CSS | 1.40% |
+| 6 | CSS | 1.41% |
 | 7 | Svelte | 1.27% |
 | 8 | Kotlin | 0.76% |
 | 9 | Shell | 0.57% |
