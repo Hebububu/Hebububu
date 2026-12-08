@@ -4,14 +4,14 @@ Ranked by GitHub’s reported code bytes across eligible repositories. Java and 
 
 | Rank | Language | Share |
 | ---: | --- | ---: |
-| 1 | Rust | 41.78% |
-| 2 | TypeScript | 33.71% |
-| 3 | Vue | 9.46% |
-| 4 | Python | 5.47% |
+| 1 | Rust | 41.80% |
+| 2 | TypeScript | 33.70% |
+| 3 | Vue | 9.45% |
+| 4 | Python | 5.46% |
 | 5 | HTML | 4.32% |
 | 6 | CSS | 1.40% |
-| 7 | Svelte | 1.27% |
-| 8 | Kotlin | 0.76% |
+| 7 | Svelte | 1.26% |
+| 8 | Kotlin | 0.75% |
 | 9 | Shell | 0.57% |
 | 10 | Slint | 0.30% |
 | 11 | PLpgSQL | 0.22% |
@@ -19,7 +19,7 @@ Ranked by GitHub’s reported code bytes across eligible repositories. Java and 
 | 13 | HCL | 0.17% |
 | 14 | Dockerfile | 0.16% |
 | 15 | C# | 0.15% |
-| 16 | PowerShell | 0.03% |
+| 16 | PowerShell | 0.04% |
 | 17 | Mermaid | &lt;0.01% |
 | 18 | WGSL | &lt;0.01% |
 | 19 | C++ | &lt;0.01% |
